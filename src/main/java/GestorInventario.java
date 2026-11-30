@@ -1,5 +1,3 @@
-package main.java;
-
 public class GestorInventario {
 
     public double calcularPrecioFinal(double precioBase, double porcentajeDescuento, boolean esClienteFrecuente) {
